@@ -25,6 +25,6 @@ Formulários, sistemas de inscrição e portais aceitam formatos e tamanhos espe
 
 Conversão em lote, HEIC, AVIF, SVG, GIF e preservação de animações ou metadados.
 
-## Pendências
+## Publicação
 
-Definir o destino de publicação quando a versão entrar na fila de lançamento.
+Lançado na Semana 07 do Desafio 12x12. [Demo no GitHub Pages](https://jakemerson.github.io/desafio-12x12/cabe-no-limite/).

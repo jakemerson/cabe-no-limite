@@ -2,7 +2,7 @@
 
 Conversor de imagens JPG, PNG e WebP com limite opcional de tamanho. Escolha uma imagem, indique o formato de saída e defina um teto em KB ou MB se o destino exigir. Deixe o campo vazio para manter a resolução e converter na qualidade máxima do formato. A conversão e a comparação ocorrem no navegador.
 
-**Status** · Em publicação na Semana 07 do Desafio 12x12.
+**Status** · Lançado na Semana 07 do Desafio 12x12 em 29/11/2026.
 
 [Abrir o conversor](https://jakemerson.github.io/desafio-12x12/cabe-no-limite/) · [Vitrine do Desafio 12x12](https://jakemerson.github.io/desafio-12x12/)
 
